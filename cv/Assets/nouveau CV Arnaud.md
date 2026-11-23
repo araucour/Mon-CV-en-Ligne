@@ -1,20 +1,20 @@
 **IDENTITÉ**
 
 * Nom : Arnaud de Raucourt  
-* Titre : Consultant IA agentique — Finance & SI — From Strategy to Agentic Operations  
+* Titre : Consultant IA agentique — en mode FDE, embarqué dans vos équipes finance et SI — From Strategy to Agentic Operations  
 * Localisation : Laval, Pays de la Loire, France  
 * LinkedIn : linkedin.com/in/raucourt  
 * Communauté IA : https://www.ludosln.net/rejoignez-ma-communaute-ia/
 
 ---
 
-**ACCROCHE** Consultant senior, j'accompagne les directions financières et les DSI dans leur mutation numérique et agentique, de la vision stratégique à l'exécution opérationnelle : recueil des besoins, pilotage du changement, sélection éditeurs et intégrateurs, déploiement d'ERP et de CRM cloud-native (Cegid XRP Flex, (Acumatica), conception de business cases ROI et feuilles de route.
+**ACCROCHE** Consultant senior en mode FDE (Forward Deployed Engineer), je travaille au sein de vos équipes finance et SI pour faire fonctionner l'IA dans la réalité de votre entreprise : je comprends vos processus, vos irritants et vos données ; je connecte l'IA à votre SI existant (ERP, bases de données, API, fichiers Excel « maison ») ; je construis vite des solutions sur mesure (scripts, intégrations, prototypes), jusqu'à la mise en production ; je transmets à la DSI, à l'éditeur ou à la TMA ce qui doit devenir standard. J'accompagne aussi les directions financières et les DSI dans leur mutation numérique et agentique, de la vision stratégique à l'exécution opérationnelle : recueil des besoins, pilotage du changement, sélection éditeurs et intégrateurs, déploiement d'ERP et de CRM cloud-native (Cegid XRP Flex, (Acumatica), conception de business cases ROI et feuilles de route.
 
-Depuis 2023 : 
+En pratique : 
 
 * No-Code/Low-Code : Google AppSheet, Apps Script, Python, REACT, [Node.js](http://Node.js).  
-* Praticien de l'IA générative depuis 2023, je conçois et livre moi-même ou avec la DSI des assistants RAG, des agents IA et des automatisations en production, avec Claude, Gemini, Codex et Antigravity.  
-* Traducteur entre le métier et l'IT, à l'aise avec les équipes finance, conformité, data et SI. Membre depuis l’origine du QG de l'IA.
+* Praticien de l'IA générative, je conçois et livre moi-même ou avec la DSI des assistants RAG, des agents IA et des automatisations en production, avec Claude, Gemini, Codex et Antigravity.  
+* Traducteur entre le métier et l'IT, à l'aise face à un dirigeant comme avec les équipes finance, conformité, data et SI ; autonome, pragmatique, orienté résultat plutôt que perfection. Membre du QG de l'IA.
 
 ---
 
@@ -31,14 +31,14 @@ Depuis 2023 :
 * Gouvernance & conformité  
 * Gestion de projets complexes
 
-*IA & Agentic Technologies (depuis 2023\) :*
+*IA & Agentic Technologies :*
 
 * Prompt Engineering (méthode POSER, balises XML, few-shot)  
 * Vibe Coding  
 * Agentic Loops & orchestration d'agents IA  
 * RAG & recherche sémantique, serveurs MCP  
 * Modèles et outils : Claude (Anthropic), Claude Code, Gemini (Google), Codex (OpenAI), Antigravity (Google), NotebookLM, ElevenLabs  
-* Membre depuis l’origine du QG de l'IA
+* Membre du QG de l'IA
 
 ---
 
@@ -48,11 +48,13 @@ Depuis 2023 :
 
 * 2026 : Agent de contrôle automatisé des charges (11 fournisseurs, \~3 000 factures/an, 20 M€). Résultats : 160 h/an éliminées, 63,5 % de couverture automatisée, 375 anomalies détectées sur le dernier trimestre dont écarts de facturation.  
   Conception et développement d'une boucle d'amélioration continue à l'aide d'un agent de contrôle automatisé des charges pour un  opérateur de services. Tableau de bord web pour le pilotage et la visualisation des contrôles et des anomalies à corriger. L'IA a été utilisée pour l'apprentissage de nouveaux profils fournisseurs, le développement du code, l'analyse et le diagnostic des anomalies, l'amélioration de l'outil.  
+* 2026 : Outil d'aide au devis pour un groupe de transport aérien : coût de revient d'un vol par itinéraire (carburant, navigation, assistance, redevances, catering), bâti sur 10 497 factures Cegid XRP Flex, 7 307 PDF lus automatiquement (OCR) et 14 470 vols ; 395 aéroports, 85 % des montants prouvés par la facture ; 48 k€ d'erreurs de saisie détectées. Maquette livrée avec Claude Code (multi-agents), régénérable hors ligne.
+
 * 2026 : Fiabilisation du référentiel fournisseurs/clients Cegid XRP Flex (1 174 tiers) en vue de la conformité facturation électronique 2026\. Mise en place d'un pipeline de validation multi-sources : API INSEE Sirene, OCR factures PDF, heuristiques de réconciliation et interrogation de l'annuaire Chorus Pro. Taux de couverture SIRET porté à 91,6 % avec identification de 45 entités publiques éligibles Chorus et production d'un dashboard de revue métier priorisé par niveau de risque.
 
 * 2026 : Pulse — assistant conversationnel RAG pour le support de Cegid XRP Flex : recherche sémantique sur 10 600 extraits indexés (tickets Jira, documentations PDF), réponses générées par Gemini, déployé sur Google Cloud (V2 en mai 2026).
 
-* 2026 : Conception d'un serveur MCP en lecture seule sur Cegid XRP Flex (9 outils, 5 cas d'usage comptables) et d'une interface Factorial – Cegid XRP Flex en flux API pour le suivi des cartes professionnelles multi-entités.
+* 2026 : Conception d'un serveur MCP en lecture seule sur Cegid XRP Flex (9 outils, 5 cas d'usage comptables) et d'une interface Factorial – Cegid XRP Flex en flux API pour le suivi des cartes professionnelles multi-entités, mise en production en novembre 2026 après recette (304 lots intégrés, aucun doublon).
 
 * 2026 : Stratégie de déploiement de l'IA pour une direction financière de 9 personnes : cas d'usage, feuille de route à 18 mois, gouvernance des PoC avec la DSI.
 
