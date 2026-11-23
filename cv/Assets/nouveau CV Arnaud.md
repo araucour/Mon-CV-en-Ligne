@@ -54,7 +54,7 @@ En pratique :
 
 * 2026 : Pulse — assistant conversationnel RAG pour le support de Cegid XRP Flex : recherche sémantique sur 10 600 extraits indexés (tickets Jira, documentations PDF), réponses générées par Gemini, déployé sur Google Cloud (V2 en mai 2026).
 
-* 2026 : Conception d'un serveur MCP en lecture seule sur Cegid XRP Flex (9 outils, 5 cas d'usage comptables) et d'une interface Factorial – Cegid XRP Flex en flux API pour le suivi des cartes professionnelles multi-entités, mise en production en novembre 2026 après recette (304 lots intégrés, aucun doublon).
+* 2026 : Conception d'un serveur MCP en lecture seule sur Cegid XRP Flex (4 outils de lecture) et d'une interface Factorial – Cegid XRP Flex en flux API pour le suivi des cartes professionnelles multi-entités, mise en production en novembre 2026 après recette (304 lots intégrés, aucun doublon).
 
 * 2026 : Stratégie de déploiement de l'IA pour une direction financière de 9 personnes : cas d'usage, feuille de route à 18 mois, gouvernance des PoC avec la DSI.
 
