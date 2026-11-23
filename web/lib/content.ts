@@ -6,7 +6,7 @@ export const site = {
   baseUrl: "https://garros.ai",
   tagline: "Le dernier kilomètre de l'IA, au cœur de vos équipes finance et SI.",
   description:
-    "Conseil en transformation IA pour PME et dirigeants. Une méthode en 4 temps — audit, feuille de route, déploiement, autonomie — pour passer de l'IA qu'on interroge à l'IA qui agit.",
+    "IA agentique en mode FDE pour les directions financières et les DSI. Une méthode en 4 temps — audit, feuille de route, déploiement, autonomie — pour passer de l'IA qu'on interroge à l'IA qui agit.",
   email: "contact@garros.ai",
   linkedin: "https://www.linkedin.com/in/raucourt",
   cv: "/cv",
@@ -26,7 +26,7 @@ export const hero = {
   titleLead: "Le dernier kilomètre de l'IA,",
   titleEmph: "au cœur de vos équipes finance et SI.",
   subtitle:
-    "L'Intelligence Artificielle ne creuse plus un écart de compétence. Elle creuse un écart de vitesse. J'aide les PME et leurs dirigeants à passer de l'IA qu'on interroge à l'IA qui agit — avec une méthode, pas un PowerPoint.",
+    "L'Intelligence Artificielle ne creuse plus un écart de compétence. Elle creuse un écart de vitesse. J'aide les directions financières et les DSI à passer de l'IA qu'on interroge à l'IA qui agit : embarqué en mode FDE dans leurs équipes, je la branche sur leurs données et leur ERP — avec une méthode, pas un PowerPoint.",
   ctaPrimary: { href: "/#contact", label: "Réserver un échange" },
   ctaSecondary: { href: "/#methode", label: "Découvrir la méthode" },
 };
@@ -135,7 +135,7 @@ export const approach = {
     "Je m'appelle Arnaud de Raucourt. Je ne vends pas des slides sur « l'IA en entreprise » — je construis des outils qui tournent. Au quotidien, je conçois des automatisations, des agents IA et des applications avec les mêmes outils agentiques que je déploie chez mes clients.",
     "Mon obsession : que vous repartiez avec une capacité, pas une dépendance. La compétence IA, vous l'avez déjà sous la main. Ce qui manque, c'est la méthode pour la transformer en résultat mesurable — et c'est exactement ce que j'apporte.",
   ],
-  signature: "Garros Consulting — transformation digitale & IA pour PME et dirigeants.",
+  signature: "Garros Consulting — IA agentique en mode FDE pour les équipes finance et SI.",
 };
 
 export const finalCta = {
