@@ -68,9 +68,8 @@ export default function Footer() {
             © {year} <span className="text-copper">{site.legalName}</span>. Tous droits réservés.
           </p>
           <p>
-            L&apos;IA donne la compétence.{" "}
-            <span className="text-copper">garros.ai</span> donne la{" "}
-            <span className="text-copper">méthode.</span>
+            Le dernier kilomètre de l&apos;IA,{" "}
+            <span className="text-copper">au cœur de vos équipes finance et SI.</span>
           </p>
         </div>
       </div>

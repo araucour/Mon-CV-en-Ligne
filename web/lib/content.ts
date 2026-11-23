@@ -4,7 +4,7 @@ export const site = {
   name: "garros.ai",
   legalName: "Garros Consulting",
   baseUrl: "https://garros.ai",
-  tagline: "L'IA donne la compétence. garros.ai donne la méthode.",
+  tagline: "Le dernier kilomètre de l'IA, au cœur de vos équipes finance et SI.",
   description:
     "Conseil en transformation IA pour PME et dirigeants. Une méthode en 4 temps — audit, feuille de route, déploiement, autonomie — pour passer de l'IA qu'on interroge à l'IA qui agit.",
   email: "contact@garros.ai",
@@ -23,8 +23,8 @@ export const nav = [
 
 export const hero = {
   eyebrow: "Garros Consulting — transformation IA",
-  titleLead: "L'IA donne la compétence.",
-  titleEmph: "garros.ai donne la méthode.",
+  titleLead: "Le dernier kilomètre de l'IA,",
+  titleEmph: "au cœur de vos équipes finance et SI.",
   subtitle:
     "L'Intelligence Artificielle ne creuse plus un écart de compétence. Elle creuse un écart de vitesse. J'aide les PME et leurs dirigeants à passer de l'IA qu'on interroge à l'IA qui agit — avec une méthode, pas un PowerPoint.",
   ctaPrimary: { href: "/#contact", label: "Réserver un échange" },

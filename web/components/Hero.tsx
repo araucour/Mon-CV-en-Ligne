@@ -16,10 +16,9 @@ export default function Hero() {
           <div className="fade-in-up">
             <p className="eyebrow">{hero.eyebrow}</p>
             <h1 className="mt-6 text-4xl font-semibold leading-[1.1] tracking-tight text-espresso sm:text-5xl lg:text-6xl">
-              L&apos;IA donne la compétence.
+              Le dernier kilomètre de l&apos;IA,
               <br />
-              <span className="text-copper">garros.ai</span> donne la{" "}
-              <span className="text-copper">méthode.</span>
+              <span className="text-copper">au cœur de vos équipes finance et&nbsp;SI.</span>
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-espresso/80 sm:text-xl">
               {hero.subtitle}

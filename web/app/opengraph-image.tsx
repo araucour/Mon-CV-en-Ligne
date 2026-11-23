@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "garros.ai — L'IA donne la compétence. garros.ai donne la méthode.";
+export const alt = "garros.ai — Le dernier kilomètre de l'IA, au cœur de vos équipes finance et SI.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -78,9 +78,9 @@ export default function Image() {
               lineHeight: 1.5,
             }}
           >
-            <span style={{ color: "#5C3D22" }}>L&apos;IA donne la compétence.</span>
+            <span style={{ color: "#5C3D22" }}>Le dernier kilomètre de l&apos;IA,</span>
             <span style={{ color: "#D4763B", fontWeight: 600 }}>
-              garros.ai donne la méthode.
+              au cœur de vos équipes finance et SI.
             </span>
           </div>
         </div>

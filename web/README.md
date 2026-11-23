@@ -1,7 +1,7 @@
 # garros.ai — Site vitrine
 
 Site vitrine de **Garros Consulting** (conseil en transformation IA).
-Positionnement : « L'IA donne la compétence. garros.ai donne la méthode. »
+Positionnement : « Le dernier kilomètre de l'IA, au cœur de vos équipes finance et SI. »
 
 Stack : **Next.js 14 (App Router) · TypeScript · Tailwind CSS · Resend · Vercel Analytics**.
 

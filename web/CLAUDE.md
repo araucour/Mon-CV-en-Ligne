@@ -57,7 +57,7 @@ Palette (à définir comme tokens nommés dans `tailwind.config.ts`, pas en vale
 
 ## Voix de marque — l'angle, pas un catalogue
 
-Positionnement central : **« L'IA donne la compétence. garros.ai donne la méthode. »**
+Positionnement central : **« Le dernier kilomètre de l'IA, au cœur de vos équipes finance et SI. »**
 
 Le message structurant est **l'écart de vitesse** : l'IA conversationnelle (on interroge, le volume dépend du temps humain) vs l'IA agentique (elle agit seule, le volume ne dépend plus que de la capacité de calcul) ; l'écart se compose comme des intérêts. La home **raconte cet écart d'abord**, puis présente la méthode comme réponse — ce n'est jamais une simple liste de services.
 
